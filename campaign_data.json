@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28T07:37:26.838816",
+  "last_updated": "2026-11-29T07:03:17.343298",
   "total_stores": 61,
-  "successful": 0,
+  "successful": 43,
   "stores": [
     {
       "id": "ushiku",
@@ -9,9 +9,13 @@
       "region": "茨城",
       "url": "https://kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kappaseitai.com', port=443): Failed to resolve 'kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:57:09.102802",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "tsuchiura",
@@ -19,9 +23,13 @@
       "region": "茨城",
       "url": "https://tsuchiura.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='tsuchiura.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tsuchiura.kappaseitai.com', port=443): Failed to resolve 'tsuchiura.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 7,
+        "timestamp": "2026-11-29T06:57:12.810989",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "moriya",
@@ -29,9 +37,13 @@
       "region": "茨城",
       "url": "https://moriya.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='moriya.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='moriya.kappaseitai.com', port=443): Failed to resolve 'moriya.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:57:16.568262",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hitachinaka",
@@ -39,9 +51,13 @@
       "region": "茨城",
       "url": "https://hitachinaka.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='hitachinaka.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hitachinaka.kappaseitai.com', port=443): Failed to resolve 'hitachinaka.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:57:20.137793",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hitachi",
@@ -49,9 +65,13 @@
       "region": "茨城",
       "url": "https://hitachi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='hitachi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hitachi.kappaseitai.com', port=443): Failed to resolve 'hitachi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:57:23.683051",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "tsukuba",
@@ -59,9 +79,13 @@
       "region": "茨城",
       "url": "https://tsukuba.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='tsukuba.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tsukuba.kappaseitai.com', port=443): Failed to resolve 'tsukuba.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:57:27.250808",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "koga",
@@ -69,9 +93,13 @@
       "region": "茨城",
       "url": "https://koga.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='koga.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='koga.kappaseitai.com', port=443): Failed to resolve 'koga.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:57:31.093750",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "mito",
@@ -79,9 +107,13 @@
       "region": "茨城",
       "url": "https://mito.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='mito.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='mito.kappaseitai.com', port=443): Failed to resolve 'mito.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:57:34.710645",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "asahikawa",
@@ -89,9 +121,13 @@
       "region": "北海道",
       "url": "https://asahikawa.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='asahikawa.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='asahikawa.kappaseitai.com', port=443): Failed to resolve 'asahikawa.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:57:38.327398",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "sapporonishioka",
@@ -99,9 +135,13 @@
       "region": "北海道",
       "url": "https://sapporonishioka.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='sapporonishioka.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sapporonishioka.kappaseitai.com', port=443): Failed to resolve 'sapporonishioka.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:57:41.769776",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "higashikuyakusyo",
@@ -110,8 +150,7 @@
       "url": "https://higashikuyakusyo.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='higashikuyakusyo.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='higashikuyakusyo.kappaseitai.com', port=443): Failed to resolve 'higashikuyakusyo.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "obihiro",
@@ -120,8 +159,7 @@
       "url": "https://obihiro.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='obihiro.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='obihiro.kappaseitai.com', port=443): Failed to resolve 'obihiro.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "morioka",
@@ -129,9 +167,13 @@
       "region": "岩手",
       "url": "https://morioka.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='morioka.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='morioka.kappaseitai.com', port=443): Failed to resolve 'morioka.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 7,
+        "timestamp": "2026-11-29T06:58:09.700937",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "sendai",
@@ -139,9 +181,13 @@
       "region": "宮城",
       "url": "https://sendai.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='sendai.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='sendai.kappaseitai.com', port=443): Failed to resolve 'sendai.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:58:13.261537",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "tomiya",
@@ -149,9 +195,13 @@
       "region": "宮城",
       "url": "https://tomiya.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='tomiya.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tomiya.kappaseitai.com', port=443): Failed to resolve 'tomiya.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:58:16.830055",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "dainohara",
@@ -160,8 +210,7 @@
       "url": "https://dainohara.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='dainohara.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='dainohara.kappaseitai.com', port=443): Failed to resolve 'dainohara.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "koriyama",
@@ -169,9 +218,13 @@
       "region": "福島",
       "url": "https://koriyama.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='koriyama.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='koriyama.kappaseitai.com', port=443): Failed to resolve 'koriyama.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:58:32.493486",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "iwaki",
@@ -179,9 +232,13 @@
       "region": "福島",
       "url": "https://iwaki.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='iwaki.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='iwaki.kappaseitai.com', port=443): Failed to resolve 'iwaki.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:58:35.702469",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "fukushima",
@@ -190,8 +247,7 @@
       "url": "https://fukushima.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='fukushima.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='fukushima.kappaseitai.com', port=443): Failed to resolve 'fukushima.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "tochigi",
@@ -199,9 +255,13 @@
       "region": "栃木",
       "url": "https://tochigi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='tochigi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tochigi.kappaseitai.com', port=443): Failed to resolve 'tochigi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-05",
+        "remaining": 4,
+        "timestamp": "2026-11-29T06:58:51.582240",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "utsunomiya",
@@ -209,9 +269,13 @@
       "region": "栃木",
       "url": "https://utsunomiya.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='utsunomiya.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='utsunomiya.kappaseitai.com', port=443): Failed to resolve 'utsunomiya.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:58:55.242379",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "oyama",
@@ -219,9 +283,13 @@
       "region": "栃木",
       "url": "https://oyama.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='oyama.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='oyama.kappaseitai.com', port=443): Failed to resolve 'oyama.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-11-20",
+        "remaining": 2,
+        "timestamp": "2026-11-29T06:58:58.762016",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "ichikawa",
@@ -229,9 +297,13 @@
       "region": "千葉",
       "url": "https://ichikawa.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='ichikawa.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ichikawa.kappaseitai.com', port=443): Failed to resolve 'ichikawa.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:59:02.429979",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "inzai",
@@ -239,9 +311,13 @@
       "region": "千葉",
       "url": "https://inzai.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='inzai.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='inzai.kappaseitai.com', port=443): Failed to resolve 'inzai.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-01",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:59:06.021370",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kisarazu",
@@ -250,8 +326,7 @@
       "url": "https://kisarazu.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kisarazu.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kisarazu.kappaseitai.com', port=443): Failed to resolve 'kisarazu.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "matsudomabashi",
@@ -260,8 +335,7 @@
       "url": "https://matsudomabashi.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='matsudomabashi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='matsudomabashi.kappaseitai.com', port=443): Failed to resolve 'matsudomabashi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "kumagaya",
@@ -269,9 +343,13 @@
       "region": "埼玉",
       "url": "https://kumagaya.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kumagaya.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kumagaya.kappaseitai.com', port=443): Failed to resolve 'kumagaya.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-11-29",
+        "remaining": 1,
+        "timestamp": "2026-11-29T06:59:34.564696",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "azabu10ban",
@@ -279,9 +357,13 @@
       "region": "東京",
       "url": "https://azabu10ban.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='azabu10ban.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='azabu10ban.kappaseitai.com', port=443): Failed to resolve 'azabu10ban.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:59:38.249667",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nippori",
@@ -289,9 +371,13 @@
       "region": "東京",
       "url": "https://nippori.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nippori.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nippori.kappaseitai.com', port=443): Failed to resolve 'nippori.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:59:41.825145",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "ikuta",
@@ -299,9 +385,13 @@
       "region": "神奈川",
       "url": "https://ikuta.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='ikuta.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ikuta.kappaseitai.com', port=443): Failed to resolve 'ikuta.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T06:59:45.198868",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "odawara",
@@ -310,8 +400,7 @@
       "url": "https://odawara.kappaseitai.jp",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='odawara.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='odawara.kappaseitai.com', port=443): Failed to resolve 'odawara.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "matsumoto",
@@ -319,9 +408,13 @@
       "region": "長野",
       "url": "https://matsumoto.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='matsumoto.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='matsumoto.kappaseitai.com', port=443): Failed to resolve 'matsumoto.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:00:02.127016",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nagano",
@@ -330,8 +423,7 @@
       "url": "https://nagano.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nagano.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nagano.kappaseitai.com', port=443): Failed to resolve 'nagano.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "takaoka",
@@ -339,9 +431,13 @@
       "region": "富山",
       "url": "https://takaoka.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='takaoka.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='takaoka.kappaseitai.com', port=443): Failed to resolve 'takaoka.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:00:17.969915",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "toyama",
@@ -350,8 +446,7 @@
       "url": "https://toyama.kappaseitai.jp",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='toyama.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='toyama.kappaseitai.com', port=443): Failed to resolve 'toyama.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "nonoichi",
@@ -359,9 +454,13 @@
       "region": "石川",
       "url": "https://nonoichi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nonoichi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nonoichi.kappaseitai.com', port=443): Failed to resolve 'nonoichi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:00:34.131580",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kanazawa",
@@ -370,8 +469,7 @@
       "url": "https://kanazawa.kappaseitai.jp",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kanazawa.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kanazawa.kappaseitai.com', port=443): Failed to resolve 'kanazawa.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "owariasahi",
@@ -379,9 +477,13 @@
       "region": "愛知",
       "url": "https://owariasahi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='owariasahi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='owariasahi.kappaseitai.com', port=443): Failed to resolve 'owariasahi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:00:53.099122",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "toyohashi",
@@ -398,9 +500,13 @@
       "region": "滋賀",
       "url": "https://kusatsu.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kusatsu.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kusatsu.kappaseitai.com', port=443): Failed to resolve 'kusatsu.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:01:02.150500",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "osakafukushima",
@@ -409,8 +515,7 @@
       "url": "https://osakafukushima.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='osakafukushima.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='osakafukushima.kappaseitai.com', port=443): Failed to resolve 'osakafukushima.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "tenjinbashi",
@@ -419,8 +524,7 @@
       "url": "https://tenjinbashi.kappa-seitai.jp",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='tenjinbashi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='tenjinbashi.kappaseitai.com', port=443): Failed to resolve 'tenjinbashi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "nishiakashi",
@@ -428,9 +532,13 @@
       "region": "兵庫",
       "url": "https://nishiakashi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nishiakashi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nishiakashi.kappaseitai.com', port=443): Failed to resolve 'nishiakashi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:01:30.263498",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "naraoji",
@@ -438,9 +546,13 @@
       "region": "奈良",
       "url": "https://naraoji.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='naraoji.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='naraoji.kappaseitai.com', port=443): Failed to resolve 'naraoji.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:01:33.598362",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hiroshima",
@@ -448,9 +560,13 @@
       "region": "広島",
       "url": "https://hiroshima.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='hiroshima.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hiroshima.kappaseitai.com', port=443): Failed to resolve 'hiroshima.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:01:37.143761",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hiroshimaminami",
@@ -458,9 +574,13 @@
       "region": "広島",
       "url": "https://hiroshimaminami.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='hiroshimaminami.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hiroshimaminami.kappaseitai.com', port=443): Failed to resolve 'hiroshimaminami.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:01:40.704508",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kure",
@@ -468,9 +588,13 @@
       "region": "広島",
       "url": "https://kure.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kure.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kure.kappaseitai.com', port=443): Failed to resolve 'kure.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:01:44.110638",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hiroshimagion",
@@ -478,9 +602,13 @@
       "region": "広島",
       "url": "https://hiroshimagion.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='hiroshimagion.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hiroshimagion.kappaseitai.com', port=443): Failed to resolve 'hiroshimagion.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:01:47.434185",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hatsukaichi",
@@ -488,9 +616,13 @@
       "region": "広島",
       "url": "https://hatsukaichi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='hatsukaichi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='hatsukaichi.kappaseitai.com', port=443): Failed to resolve 'hatsukaichi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:01:51.032077",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "otemon",
@@ -498,9 +630,13 @@
       "region": "福岡",
       "url": "https://otemon.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='otemon.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='otemon.kappaseitai.com', port=443): Failed to resolve 'otemon.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:01:54.645456",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kitakyushu",
@@ -508,9 +644,13 @@
       "region": "福岡",
       "url": "https://kitakyushu.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kitakyushu.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kitakyushu.kappaseitai.com', port=443): Failed to resolve 'kitakyushu.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:01:58.218240",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kurume",
@@ -518,9 +658,13 @@
       "region": "福岡",
       "url": "https://kurume.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kurume.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kurume.kappaseitai.com', port=443): Failed to resolve 'kurume.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-29T07:02:01.786980",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nagamine",
@@ -528,9 +672,13 @@
       "region": "熊本",
       "url": "https://nagamine.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nagamine.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nagamine.kappaseitai.com', port=443): Failed to resolve 'nagamine.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:02:05.597480",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kumamotoshimasaki",
@@ -538,9 +686,13 @@
       "region": "熊本",
       "url": "https://kumamotoshimasaki.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kumamotoshimasaki.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kumamotoshimasaki.kappaseitai.com', port=443): Failed to resolve 'kumamotoshimasaki.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:02:09.046995",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "miyazaki",
@@ -549,8 +701,7 @@
       "url": "https://miyazaki.kappaseitai.jp",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='miyazaki.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='miyazaki.kappaseitai.com', port=443): Failed to resolve 'miyazaki.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "kagoshima",
@@ -559,8 +710,7 @@
       "url": "https://kagoshima.kappaseitai.com",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='kagoshima.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='kagoshima.kappaseitai.com', port=443): Failed to resolve 'kagoshima.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "naha",
@@ -568,9 +718,13 @@
       "region": "沖縄",
       "url": "https://naha.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='naha.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='naha.kappaseitai.com', port=443): Failed to resolve 'naha.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:02:37.287025",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nagasaki",
@@ -579,8 +733,7 @@
       "url": "https://nagasaki.kappaseitai.com/",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nagasaki.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nagasaki.kappaseitai.com', port=443): Failed to resolve 'nagasaki.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "tsukubabanpaku",
@@ -589,8 +742,7 @@
       "url": "https://banpakupark.kappaseitai.com/",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='banpakupark.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='banpakupark.kappaseitai.com', port=443): Failed to resolve 'banpakupark.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     },
     {
       "id": "hairinzai",
@@ -598,9 +750,13 @@
       "region": "千葉",
       "url": "https://inzai.kappaseitai.com/hatsumou?gad_source=1&gad_campaignid=23707557756&gbraid=0AAAAApkuCUqHAglQ7RMp8uhPGSI3ofNov&gclid=CjwKCAjwrNrQBhBjEiwAoR4VO9Ud2Ks5EUZWnPBIzEKRfvHhtd4O5ZSQLx08HSj_jWOEA_5yxl2tyBoCUcwQAvD_BwE",
       "active": true,
-      "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='inzai.kappaseitai.com', port=443): Max retries exceeded with url: /hatsumou?gad_source=1&gad_campaignid=23707557756&gbraid=0AAAAApkuCUqHAglQ7RMp8uhPGSI3ofNov&gclid=CjwKCAjwrNrQBhBjEiwAoR4VO9Ud2Ks5EUZWnPBIzEKRfvHhtd4O5ZSQLx08HSj_jWOEA_5yxl2tyBoCUcwQAvD_BwE (Caused by NameResolutionError(\"HTTPSConnection(host='inzai.kappaseitai.com', port=443): Failed to resolve 'inzai.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "data": {
+        "deadline": "2026-12-01",
+        "remaining": 3,
+        "timestamp": "2026-11-29T07:03:05.127009",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nagamachi",
@@ -609,8 +765,7 @@
       "url": "https://nagamachi.kappaseitai.com/",
       "active": true,
       "data": null,
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='nagamachi.kappaseitai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nagamachi.kappaseitai.com', port=443): Failed to resolve 'nagamachi.kappaseitai.com' ([Errno -3] Temporary failure in name resolution)\"))"
+      "status": "timeout"
     }
   ]
 }
