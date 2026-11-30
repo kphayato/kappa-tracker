@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T07:03:17.343298",
+  "last_updated": "2026-11-30T07:47:37.371346",
   "total_stores": 61,
-  "successful": 43,
+  "successful": 60,
   "stores": [
     {
       "id": "ushiku",
@@ -12,7 +12,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:57:09.102802",
+        "timestamp": "2026-11-30T07:44:11.117651",
         "success": true
       },
       "status": "success"
@@ -26,7 +26,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 7,
-        "timestamp": "2026-11-29T06:57:12.810989",
+        "timestamp": "2026-11-30T07:44:14.759722",
         "success": true
       },
       "status": "success"
@@ -40,7 +40,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:57:16.568262",
+        "timestamp": "2026-11-30T07:44:18.218666",
         "success": true
       },
       "status": "success"
@@ -54,7 +54,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:57:20.137793",
+        "timestamp": "2026-11-30T07:44:21.434199",
         "success": true
       },
       "status": "success"
@@ -68,7 +68,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:57:23.683051",
+        "timestamp": "2026-11-30T07:44:24.812905",
         "success": true
       },
       "status": "success"
@@ -82,7 +82,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:57:27.250808",
+        "timestamp": "2026-11-30T07:44:28.231258",
         "success": true
       },
       "status": "success"
@@ -96,7 +96,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:57:31.093750",
+        "timestamp": "2026-11-30T07:44:31.494504",
         "success": true
       },
       "status": "success"
@@ -110,7 +110,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:57:34.710645",
+        "timestamp": "2026-11-30T07:44:34.669861",
         "success": true
       },
       "status": "success"
@@ -124,7 +124,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:57:38.327398",
+        "timestamp": "2026-11-30T07:44:38.132152",
         "success": true
       },
       "status": "success"
@@ -138,7 +138,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:57:41.769776",
+        "timestamp": "2026-11-30T07:44:41.296688",
         "success": true
       },
       "status": "success"
@@ -149,8 +149,13 @@
       "region": "北海道",
       "url": "https://higashikuyakusyo.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 4,
+        "timestamp": "2026-11-30T07:44:44.586244",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "obihiro",
@@ -158,8 +163,13 @@
       "region": "北海道",
       "url": "https://obihiro.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 5,
+        "timestamp": "2026-11-30T07:44:47.635617",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "morioka",
@@ -169,8 +179,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 7,
-        "timestamp": "2026-11-29T06:58:09.700937",
+        "remaining": 5,
+        "timestamp": "2026-11-30T07:44:50.837066",
         "success": true
       },
       "status": "success"
@@ -183,8 +193,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-11-29T06:58:13.261537",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:44:54.170429",
         "success": true
       },
       "status": "success"
@@ -198,7 +208,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:58:16.830055",
+        "timestamp": "2026-11-30T07:44:57.509716",
         "success": true
       },
       "status": "success"
@@ -209,8 +219,13 @@
       "region": "宮城",
       "url": "https://dainohara.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:45:00.532829",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "koriyama",
@@ -221,7 +236,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:58:32.493486",
+        "timestamp": "2026-11-30T07:45:03.746240",
         "success": true
       },
       "status": "success"
@@ -235,7 +250,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:58:35.702469",
+        "timestamp": "2026-11-30T07:45:06.675034",
         "success": true
       },
       "status": "success"
@@ -246,8 +261,13 @@
       "region": "福島",
       "url": "https://fukushima.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:45:09.764284",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "tochigi",
@@ -257,8 +277,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-05",
-        "remaining": 4,
-        "timestamp": "2026-11-29T06:58:51.582240",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:45:13.087797",
         "success": true
       },
       "status": "success"
@@ -272,7 +292,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:58:55.242379",
+        "timestamp": "2026-11-30T07:45:16.764750",
         "success": true
       },
       "status": "success"
@@ -286,7 +306,7 @@
       "data": {
         "deadline": "2026-11-20",
         "remaining": 2,
-        "timestamp": "2026-11-29T06:58:58.762016",
+        "timestamp": "2026-11-30T07:45:20.083691",
         "success": true
       },
       "status": "success"
@@ -300,7 +320,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:59:02.429979",
+        "timestamp": "2026-11-30T07:45:23.388929",
         "success": true
       },
       "status": "success"
@@ -314,7 +334,7 @@
       "data": {
         "deadline": "2026-12-01",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:59:06.021370",
+        "timestamp": "2026-11-30T07:45:26.884554",
         "success": true
       },
       "status": "success"
@@ -325,8 +345,13 @@
       "region": "千葉",
       "url": "https://kisarazu.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:45:29.982693",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "matsudomabashi",
@@ -334,8 +359,13 @@
       "region": "千葉",
       "url": "https://matsudomabashi.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:45:33.317315",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kumagaya",
@@ -344,9 +374,9 @@
       "url": "https://kumagaya.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-11-29",
-        "remaining": 1,
-        "timestamp": "2026-11-29T06:59:34.564696",
+        "deadline": "2026-12-06",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:45:36.674367",
         "success": true
       },
       "status": "success"
@@ -360,7 +390,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:59:38.249667",
+        "timestamp": "2026-11-30T07:45:40.233892",
         "success": true
       },
       "status": "success"
@@ -374,7 +404,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:59:41.825145",
+        "timestamp": "2026-11-30T07:45:43.753856",
         "success": true
       },
       "status": "success"
@@ -388,7 +418,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T06:59:45.198868",
+        "timestamp": "2026-11-30T07:45:47.136242",
         "success": true
       },
       "status": "success"
@@ -399,8 +429,13 @@
       "region": "神奈川",
       "url": "https://odawara.kappaseitai.jp",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:45:50.535375",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "matsumoto",
@@ -411,7 +446,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:00:02.127016",
+        "timestamp": "2026-11-30T07:45:53.706029",
         "success": true
       },
       "status": "success"
@@ -422,8 +457,13 @@
       "region": "長野",
       "url": "https://nagano.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:45:56.763316",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "takaoka",
@@ -434,7 +474,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:00:17.969915",
+        "timestamp": "2026-11-30T07:45:59.983699",
         "success": true
       },
       "status": "success"
@@ -445,8 +485,13 @@
       "region": "富山",
       "url": "https://toyama.kappaseitai.jp",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:46:03.776354",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nonoichi",
@@ -457,7 +502,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:00:34.131580",
+        "timestamp": "2026-11-30T07:46:07.098647",
         "success": true
       },
       "status": "success"
@@ -468,8 +513,13 @@
       "region": "石川",
       "url": "https://kanazawa.kappaseitai.jp",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:46:12.768819",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "owariasahi",
@@ -480,7 +530,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:00:53.099122",
+        "timestamp": "2026-11-30T07:46:18.268123",
         "success": true
       },
       "status": "success"
@@ -503,7 +553,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:01:02.150500",
+        "timestamp": "2026-11-30T07:46:24.719515",
         "success": true
       },
       "status": "success"
@@ -514,8 +564,13 @@
       "region": "大阪",
       "url": "https://osakafukushima.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:46:30.460087",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "tenjinbashi",
@@ -523,8 +578,13 @@
       "region": "大阪",
       "url": "https://tenjinbashi.kappa-seitai.jp",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:46:34.154189",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "nishiakashi",
@@ -535,7 +595,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:01:30.263498",
+        "timestamp": "2026-11-30T07:46:37.663348",
         "success": true
       },
       "status": "success"
@@ -549,7 +609,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:01:33.598362",
+        "timestamp": "2026-11-30T07:46:41.003786",
         "success": true
       },
       "status": "success"
@@ -563,7 +623,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:01:37.143761",
+        "timestamp": "2026-11-30T07:46:44.414073",
         "success": true
       },
       "status": "success"
@@ -577,7 +637,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:01:40.704508",
+        "timestamp": "2026-11-30T07:46:47.821240",
         "success": true
       },
       "status": "success"
@@ -591,7 +651,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:01:44.110638",
+        "timestamp": "2026-11-30T07:46:51.003327",
         "success": true
       },
       "status": "success"
@@ -605,7 +665,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:01:47.434185",
+        "timestamp": "2026-11-30T07:46:54.154473",
         "success": true
       },
       "status": "success"
@@ -619,7 +679,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:01:51.032077",
+        "timestamp": "2026-11-30T07:46:57.362444",
         "success": true
       },
       "status": "success"
@@ -633,7 +693,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:01:54.645456",
+        "timestamp": "2026-11-30T07:47:00.788585",
         "success": true
       },
       "status": "success"
@@ -647,7 +707,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:01:58.218240",
+        "timestamp": "2026-11-30T07:47:04.209479",
         "success": true
       },
       "status": "success"
@@ -661,7 +721,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-11-29T07:02:01.786980",
+        "timestamp": "2026-11-30T07:47:07.839227",
         "success": true
       },
       "status": "success"
@@ -675,7 +735,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:02:05.597480",
+        "timestamp": "2026-11-30T07:47:11.306406",
         "success": true
       },
       "status": "success"
@@ -689,7 +749,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:02:09.046995",
+        "timestamp": "2026-11-30T07:47:14.477299",
         "success": true
       },
       "status": "success"
@@ -700,8 +760,13 @@
       "region": "宮崎",
       "url": "https://miyazaki.kappaseitai.jp",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 4,
+        "timestamp": "2026-11-30T07:47:17.739469",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "kagoshima",
@@ -709,8 +774,13 @@
       "region": "鹿児島",
       "url": "https://kagoshima.kappaseitai.com",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 2,
+        "timestamp": "2026-11-30T07:47:20.769229",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "naha",
@@ -721,7 +791,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:02:37.287025",
+        "timestamp": "2026-11-30T07:47:24.186538",
         "success": true
       },
       "status": "success"
@@ -732,8 +802,13 @@
       "region": "長崎",
       "url": "https://nagasaki.kappaseitai.com/",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:47:27.493919",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "tsukubabanpaku",
@@ -741,8 +816,13 @@
       "region": "茨城",
       "url": "https://banpakupark.kappaseitai.com/",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:47:30.800888",
+        "success": true
+      },
+      "status": "success"
     },
     {
       "id": "hairinzai",
@@ -753,7 +833,7 @@
       "data": {
         "deadline": "2026-12-01",
         "remaining": 3,
-        "timestamp": "2026-11-29T07:03:05.127009",
+        "timestamp": "2026-11-30T07:47:33.887252",
         "success": true
       },
       "status": "success"
@@ -764,8 +844,13 @@
       "region": "宮城県",
       "url": "https://nagamachi.kappaseitai.com/",
       "active": true,
-      "data": null,
-      "status": "timeout"
+      "data": {
+        "deadline": "2026-12-04",
+        "remaining": 3,
+        "timestamp": "2026-11-30T07:47:37.370426",
+        "success": true
+      },
+      "status": "success"
     }
   ]
 }
