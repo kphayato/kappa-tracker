@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T15:40:35.030375",
+  "last_updated": "2026-12-02T21:16:10.077781",
   "total_stores": 61,
   "successful": 60,
   "stores": [
@@ -12,7 +12,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:01.890795",
+        "timestamp": "2026-12-02T21:12:34.775842",
         "success": true
       },
       "status": "success"
@@ -26,7 +26,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:06.253036",
+        "timestamp": "2026-12-02T21:12:38.302995",
         "success": true
       },
       "status": "success"
@@ -40,7 +40,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:37:09.977963",
+        "timestamp": "2026-12-02T21:12:41.872487",
         "success": true
       },
       "status": "success"
@@ -54,7 +54,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:13.278395",
+        "timestamp": "2026-12-02T21:12:45.176748",
         "success": true
       },
       "status": "success"
@@ -67,8 +67,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 2,
-        "timestamp": "2026-12-01T15:37:17.090202",
+        "remaining": 1,
+        "timestamp": "2026-12-02T21:12:48.924956",
         "success": true
       },
       "status": "success"
@@ -80,9 +80,9 @@
       "url": "https://tsukuba.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-04",
+        "deadline": "2026-12-11",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:37:20.659520",
+        "timestamp": "2026-12-02T21:12:52.702172",
         "success": true
       },
       "status": "success"
@@ -96,7 +96,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:23.949263",
+        "timestamp": "2026-12-02T21:12:56.165253",
         "success": true
       },
       "status": "success"
@@ -110,7 +110,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:37:27.229596",
+        "timestamp": "2026-12-02T21:12:59.728601",
         "success": true
       },
       "status": "success"
@@ -124,7 +124,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:30.917844",
+        "timestamp": "2026-12-02T21:13:03.270372",
         "success": true
       },
       "status": "success"
@@ -138,7 +138,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:34.201535",
+        "timestamp": "2026-12-02T21:13:06.659848",
         "success": true
       },
       "status": "success"
@@ -151,8 +151,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:37:37.658816",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:13:09.896026",
         "success": true
       },
       "status": "success"
@@ -166,7 +166,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:41.048514",
+        "timestamp": "2026-12-02T21:13:13.360301",
         "success": true
       },
       "status": "success"
@@ -179,8 +179,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:37:44.621020",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:13:16.946532",
         "success": true
       },
       "status": "success"
@@ -193,8 +193,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 2,
-        "timestamp": "2026-12-01T15:37:48.678395",
+        "remaining": 1,
+        "timestamp": "2026-12-02T21:13:20.517644",
         "success": true
       },
       "status": "success"
@@ -208,7 +208,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:37:52.606940",
+        "timestamp": "2026-12-02T21:13:24.103419",
         "success": true
       },
       "status": "success"
@@ -222,7 +222,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 1,
-        "timestamp": "2026-12-01T15:37:55.723184",
+        "timestamp": "2026-12-02T21:13:27.349484",
         "success": true
       },
       "status": "success"
@@ -235,8 +235,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 1,
-        "timestamp": "2026-12-01T15:37:59.257873",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:13:30.890781",
         "success": true
       },
       "status": "success"
@@ -250,7 +250,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:38:02.668927",
+        "timestamp": "2026-12-02T21:13:34.458294",
         "success": true
       },
       "status": "success"
@@ -264,7 +264,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:06.821834",
+        "timestamp": "2026-12-02T21:13:37.952509",
         "success": true
       },
       "status": "success"
@@ -278,7 +278,7 @@
       "data": {
         "deadline": "2026-12-05",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:38:10.525976",
+        "timestamp": "2026-12-02T21:13:41.732605",
         "success": true
       },
       "status": "success"
@@ -292,7 +292,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:38:14.204432",
+        "timestamp": "2026-12-02T21:13:45.253921",
         "success": true
       },
       "status": "success"
@@ -306,7 +306,7 @@
       "data": {
         "deadline": "2026-11-20",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:38:17.813830",
+        "timestamp": "2026-12-02T21:13:48.792455",
         "success": true
       },
       "status": "success"
@@ -320,7 +320,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:21.501984",
+        "timestamp": "2026-12-02T21:13:52.295784",
         "success": true
       },
       "status": "success"
@@ -334,7 +334,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:25.095810",
+        "timestamp": "2026-12-02T21:13:55.927207",
         "success": true
       },
       "status": "success"
@@ -348,7 +348,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:28.233398",
+        "timestamp": "2026-12-02T21:13:59.141777",
         "success": true
       },
       "status": "success"
@@ -362,7 +362,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:38:31.342228",
+        "timestamp": "2026-12-02T21:14:02.630256",
         "success": true
       },
       "status": "success"
@@ -375,8 +375,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-06",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:38:34.854689",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:14:06.228404",
         "success": true
       },
       "status": "success"
@@ -390,7 +390,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:38.488153",
+        "timestamp": "2026-12-02T21:14:09.858353",
         "success": true
       },
       "status": "success"
@@ -404,7 +404,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:42.308863",
+        "timestamp": "2026-12-02T21:14:13.487089",
         "success": true
       },
       "status": "success"
@@ -418,7 +418,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:45.577100",
+        "timestamp": "2026-12-02T21:14:16.928696",
         "success": true
       },
       "status": "success"
@@ -432,7 +432,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:38:50.175711",
+        "timestamp": "2026-12-02T21:14:20.436060",
         "success": true
       },
       "status": "success"
@@ -446,7 +446,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 1,
-        "timestamp": "2026-12-01T15:38:53.926715",
+        "timestamp": "2026-12-02T21:14:23.956174",
         "success": true
       },
       "status": "success"
@@ -460,7 +460,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:38:57.585795",
+        "timestamp": "2026-12-02T21:14:27.391606",
         "success": true
       },
       "status": "success"
@@ -474,7 +474,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:01.367763",
+        "timestamp": "2026-12-02T21:14:30.932522",
         "success": true
       },
       "status": "success"
@@ -488,7 +488,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:05.018537",
+        "timestamp": "2026-12-02T21:14:34.458690",
         "success": true
       },
       "status": "success"
@@ -502,7 +502,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:09.487510",
+        "timestamp": "2026-12-02T21:14:38.019259",
         "success": true
       },
       "status": "success"
@@ -516,7 +516,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:13.334978",
+        "timestamp": "2026-12-02T21:14:41.895598",
         "success": true
       },
       "status": "success"
@@ -530,7 +530,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:16.812317",
+        "timestamp": "2026-12-02T21:14:45.340020",
         "success": true
       },
       "status": "success"
@@ -553,7 +553,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:23.296405",
+        "timestamp": "2026-12-02T21:14:51.683764",
         "success": true
       },
       "status": "success"
@@ -567,7 +567,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:26.455980",
+        "timestamp": "2026-12-02T21:14:55.162257",
         "success": true
       },
       "status": "success"
@@ -581,7 +581,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:30.234538",
+        "timestamp": "2026-12-02T21:14:59.349200",
         "success": true
       },
       "status": "success"
@@ -595,7 +595,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:33.736355",
+        "timestamp": "2026-12-02T21:15:02.914874",
         "success": true
       },
       "status": "success"
@@ -609,7 +609,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:37.126581",
+        "timestamp": "2026-12-02T21:15:06.379312",
         "success": true
       },
       "status": "success"
@@ -623,7 +623,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:40.625196",
+        "timestamp": "2026-12-02T21:15:09.782430",
         "success": true
       },
       "status": "success"
@@ -637,7 +637,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:39:44.173883",
+        "timestamp": "2026-12-02T21:15:13.337727",
         "success": true
       },
       "status": "success"
@@ -651,7 +651,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:47.412698",
+        "timestamp": "2026-12-02T21:15:16.683023",
         "success": true
       },
       "status": "success"
@@ -665,7 +665,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:50.782799",
+        "timestamp": "2026-12-02T21:15:20.124454",
         "success": true
       },
       "status": "success"
@@ -679,7 +679,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:39:53.997349",
+        "timestamp": "2026-12-02T21:15:23.650518",
         "success": true
       },
       "status": "success"
@@ -692,8 +692,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:39:57.523060",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:15:27.241989",
         "success": true
       },
       "status": "success"
@@ -707,7 +707,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:40:01.032032",
+        "timestamp": "2026-12-02T21:15:30.882118",
         "success": true
       },
       "status": "success"
@@ -721,7 +721,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:40:04.624504",
+        "timestamp": "2026-12-02T21:15:34.489365",
         "success": true
       },
       "status": "success"
@@ -735,7 +735,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:40:08.174790",
+        "timestamp": "2026-12-02T21:15:40.077193",
         "success": true
       },
       "status": "success"
@@ -748,8 +748,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 2,
-        "timestamp": "2026-12-01T15:40:11.533825",
+        "remaining": 1,
+        "timestamp": "2026-12-02T21:15:43.525411",
         "success": true
       },
       "status": "success"
@@ -762,8 +762,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:40:15.290331",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:15:47.308023",
         "success": true
       },
       "status": "success"
@@ -777,7 +777,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 2,
-        "timestamp": "2026-12-01T15:40:18.426651",
+        "timestamp": "2026-12-02T21:15:50.781766",
         "success": true
       },
       "status": "success"
@@ -790,8 +790,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:40:21.947723",
+        "remaining": 1,
+        "timestamp": "2026-12-02T21:15:56.610442",
         "success": true
       },
       "status": "success"
@@ -805,7 +805,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:40:25.320572",
+        "timestamp": "2026-12-02T21:16:00.028021",
         "success": true
       },
       "status": "success"
@@ -819,7 +819,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:40:28.695744",
+        "timestamp": "2026-12-02T21:16:03.627598",
         "success": true
       },
       "status": "success"
@@ -833,7 +833,7 @@
       "data": {
         "deadline": "2026-12-04",
         "remaining": 3,
-        "timestamp": "2026-12-01T15:40:31.897020",
+        "timestamp": "2026-12-02T21:16:06.857088",
         "success": true
       },
       "status": "success"
@@ -846,8 +846,8 @@
       "active": true,
       "data": {
         "deadline": "2026-12-04",
-        "remaining": 3,
-        "timestamp": "2026-12-01T15:40:35.029499",
+        "remaining": 2,
+        "timestamp": "2026-12-02T21:16:10.076983",
         "success": true
       },
       "status": "success"
