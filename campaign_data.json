@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T14:09:51.052287",
+  "last_updated": "2026-12-11T05:34:55.065615",
   "total_stores": 61,
   "successful": 60,
   "stores": [
@@ -10,9 +10,9 @@
       "url": "https://kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:06:05.333912",
+        "timestamp": "2026-12-11T05:31:26.738188",
         "success": true
       },
       "status": "success"
@@ -24,9 +24,9 @@
       "url": "https://tsuchiura.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 3,
-        "timestamp": "2026-12-10T14:06:09.237140",
+        "deadline": "2026-12-18",
+        "remaining": 7,
+        "timestamp": "2026-12-11T05:31:30.595079",
         "success": true
       },
       "status": "success"
@@ -38,9 +38,9 @@
       "url": "https://moriya.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:06:12.868312",
+        "timestamp": "2026-12-11T05:31:34.279052",
         "success": true
       },
       "status": "success"
@@ -52,9 +52,9 @@
       "url": "https://hitachinaka.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 2,
-        "timestamp": "2026-12-10T14:06:16.462533",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:31:37.807328",
         "success": true
       },
       "status": "success"
@@ -66,9 +66,9 @@
       "url": "https://hitachi.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:06:20.331744",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:31:41.556058",
         "success": true
       },
       "status": "success"
@@ -80,9 +80,9 @@
       "url": "https://tsukuba.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:06:23.985022",
+        "timestamp": "2026-12-11T05:31:45.045647",
         "success": true
       },
       "status": "success"
@@ -94,9 +94,9 @@
       "url": "https://koga.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:06:27.417823",
+        "timestamp": "2026-12-11T05:31:48.356141",
         "success": true
       },
       "status": "success"
@@ -108,9 +108,9 @@
       "url": "https://mito.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 3,
-        "timestamp": "2026-12-10T14:06:30.818230",
+        "deadline": "2026-12-18",
+        "remaining": 2,
+        "timestamp": "2026-12-11T05:31:51.923456",
         "success": true
       },
       "status": "success"
@@ -124,7 +124,7 @@
       "data": {
         "deadline": "2026-12-11",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:06:34.688283",
+        "timestamp": "2026-12-11T05:31:55.411654",
         "success": true
       },
       "status": "success"
@@ -136,9 +136,9 @@
       "url": "https://sapporonishioka.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:06:38.094957",
+        "timestamp": "2026-12-11T05:31:58.744627",
         "success": true
       },
       "status": "success"
@@ -150,9 +150,9 @@
       "url": "https://higashikuyakusyo.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:06:41.814192",
+        "deadline": "2026-12-18",
+        "remaining": 6,
+        "timestamp": "2026-12-11T05:32:02.049282",
         "success": true
       },
       "status": "success"
@@ -164,9 +164,9 @@
       "url": "https://obihiro.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 4,
-        "timestamp": "2026-12-10T14:06:45.314710",
+        "deadline": "2026-12-18",
+        "remaining": 5,
+        "timestamp": "2026-12-11T05:32:05.664045",
         "success": true
       },
       "status": "success"
@@ -178,9 +178,9 @@
       "url": "https://morioka.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 2,
-        "timestamp": "2026-12-10T14:06:48.741488",
+        "deadline": "2026-12-18",
+        "remaining": 7,
+        "timestamp": "2026-12-11T05:32:08.978818",
         "success": true
       },
       "status": "success"
@@ -192,9 +192,9 @@
       "url": "https://sendai.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:06:52.341416",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:32:12.472463",
         "success": true
       },
       "status": "success"
@@ -206,9 +206,9 @@
       "url": "https://tomiya.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:06:55.909114",
+        "timestamp": "2026-12-11T05:32:16.018902",
         "success": true
       },
       "status": "success"
@@ -220,9 +220,9 @@
       "url": "https://dainohara.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:06:59.141694",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:32:19.220794",
         "success": true
       },
       "status": "success"
@@ -234,9 +234,9 @@
       "url": "https://koriyama.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:07:02.789285",
+        "deadline": "2026-12-18",
+        "remaining": 2,
+        "timestamp": "2026-12-11T05:32:22.582127",
         "success": true
       },
       "status": "success"
@@ -250,7 +250,7 @@
       "data": {
         "deadline": "2026-12-11",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:07:06.690933",
+        "timestamp": "2026-12-11T05:32:25.744205",
         "success": true
       },
       "status": "success"
@@ -262,9 +262,9 @@
       "url": "https://fukushima.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:10.423536",
+        "timestamp": "2026-12-11T05:32:28.927272",
         "success": true
       },
       "status": "success"
@@ -276,9 +276,9 @@
       "url": "https://tochigi.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-12",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:07:14.051013",
+        "deadline": "2026-12-19",
+        "remaining": 8,
+        "timestamp": "2026-12-11T05:32:32.527387",
         "success": true
       },
       "status": "success"
@@ -290,9 +290,9 @@
       "url": "https://utsunomiya.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:07:17.597643",
+        "timestamp": "2026-12-11T05:32:35.988895",
         "success": true
       },
       "status": "success"
@@ -306,7 +306,7 @@
       "data": {
         "deadline": "2026-12-11",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:07:21.163828",
+        "timestamp": "2026-12-11T05:32:39.583001",
         "success": true
       },
       "status": "success"
@@ -318,9 +318,9 @@
       "url": "https://ichikawa.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:24.742865",
+        "timestamp": "2026-12-11T05:32:43.094305",
         "success": true
       },
       "status": "success"
@@ -334,7 +334,7 @@
       "data": {
         "deadline": "2026-12-15",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:28.345783",
+        "timestamp": "2026-12-11T05:32:46.704518",
         "success": true
       },
       "status": "success"
@@ -348,7 +348,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:31.849698",
+        "timestamp": "2026-12-11T05:32:50.121947",
         "success": true
       },
       "status": "success"
@@ -360,9 +360,9 @@
       "url": "https://matsudomabashi.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:35.360469",
+        "timestamp": "2026-12-11T05:32:53.301957",
         "success": true
       },
       "status": "success"
@@ -376,7 +376,7 @@
       "data": {
         "deadline": "2026-12-13",
         "remaining": 1,
-        "timestamp": "2026-12-10T14:07:38.964456",
+        "timestamp": "2026-12-11T05:32:56.951444",
         "success": true
       },
       "status": "success"
@@ -390,7 +390,7 @@
       "data": {
         "deadline": "2026-12-11",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:42.572694",
+        "timestamp": "2026-12-11T05:33:00.547865",
         "success": true
       },
       "status": "success"
@@ -402,9 +402,9 @@
       "url": "https://nippori.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:46.178108",
+        "timestamp": "2026-12-11T05:33:04.187052",
         "success": true
       },
       "status": "success"
@@ -416,9 +416,9 @@
       "url": "https://ikuta.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:49.614520",
+        "timestamp": "2026-12-11T05:33:07.507977",
         "success": true
       },
       "status": "success"
@@ -430,9 +430,9 @@
       "url": "https://odawara.kappaseitai.jp",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:07:54.460149",
+        "timestamp": "2026-12-11T05:33:11.456047",
         "success": true
       },
       "status": "success"
@@ -444,9 +444,9 @@
       "url": "https://matsumoto.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:07:57.978453",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:33:14.805195",
         "success": true
       },
       "status": "success"
@@ -458,9 +458,9 @@
       "url": "https://nagano.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:01.553775",
+        "timestamp": "2026-12-11T05:33:17.954776",
         "success": true
       },
       "status": "success"
@@ -472,9 +472,9 @@
       "url": "https://takaoka.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:05.151934",
+        "timestamp": "2026-12-11T05:33:21.319343",
         "success": true
       },
       "status": "success"
@@ -486,9 +486,9 @@
       "url": "https://toyama.kappaseitai.jp",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:08:08.774412",
+        "timestamp": "2026-12-11T05:33:25.055695",
         "success": true
       },
       "status": "success"
@@ -500,9 +500,9 @@
       "url": "https://nonoichi.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:12.463290",
+        "timestamp": "2026-12-11T05:33:28.514613",
         "success": true
       },
       "status": "success"
@@ -514,9 +514,9 @@
       "url": "https://kanazawa.kappaseitai.jp",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 3,
-        "timestamp": "2026-12-10T14:08:16.266061",
+        "deadline": "2026-12-18",
+        "remaining": 2,
+        "timestamp": "2026-12-11T05:33:32.677589",
         "success": true
       },
       "status": "success"
@@ -530,7 +530,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:19.719375",
+        "timestamp": "2026-12-11T05:33:35.995869",
         "success": true
       },
       "status": "success"
@@ -551,9 +551,9 @@
       "url": "https://kusatsu.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:26.594185",
+        "timestamp": "2026-12-11T05:33:42.650776",
         "success": true
       },
       "status": "success"
@@ -565,9 +565,9 @@
       "url": "https://osakafukushima.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:30.429134",
+        "timestamp": "2026-12-11T05:33:45.858927",
         "success": true
       },
       "status": "success"
@@ -579,9 +579,9 @@
       "url": "https://tenjinbashi.kappa-seitai.jp",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:34.641531",
+        "timestamp": "2026-12-11T05:33:49.714777",
         "success": true
       },
       "status": "success"
@@ -593,9 +593,9 @@
       "url": "https://nishiakashi.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:38.433841",
+        "timestamp": "2026-12-11T05:33:53.234685",
         "success": true
       },
       "status": "success"
@@ -607,9 +607,9 @@
       "url": "https://naraoji.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 3,
-        "timestamp": "2026-12-10T14:08:41.941861",
+        "deadline": "2026-12-18",
+        "remaining": 2,
+        "timestamp": "2026-12-11T05:33:56.682598",
         "success": true
       },
       "status": "success"
@@ -621,9 +621,9 @@
       "url": "https://hiroshima.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:08:45.656865",
+        "timestamp": "2026-12-11T05:34:00.175090",
         "success": true
       },
       "status": "success"
@@ -637,7 +637,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:08:49.334949",
+        "timestamp": "2026-12-11T05:34:03.922743",
         "success": true
       },
       "status": "success"
@@ -651,7 +651,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:08:52.931099",
+        "timestamp": "2026-12-11T05:34:07.294801",
         "success": true
       },
       "status": "success"
@@ -663,9 +663,9 @@
       "url": "https://hiroshimagion.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:08:56.413967",
+        "timestamp": "2026-12-11T05:34:10.631372",
         "success": true
       },
       "status": "success"
@@ -679,7 +679,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:08:59.959405",
+        "timestamp": "2026-12-11T05:34:13.969137",
         "success": true
       },
       "status": "success"
@@ -693,7 +693,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:09:08.783275",
+        "timestamp": "2026-12-11T05:34:17.576654",
         "success": true
       },
       "status": "success"
@@ -705,9 +705,9 @@
       "url": "https://kitakyushu.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 2,
-        "timestamp": "2026-12-10T14:09:12.627502",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:21.160073",
         "success": true
       },
       "status": "success"
@@ -719,9 +719,9 @@
       "url": "https://kurume.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
+        "deadline": "2026-12-18",
         "remaining": 2,
-        "timestamp": "2026-12-10T14:09:16.561100",
+        "timestamp": "2026-12-11T05:34:24.673695",
         "success": true
       },
       "status": "success"
@@ -733,9 +733,9 @@
       "url": "https://nagamine.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:09:20.389420",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:28.088276",
         "success": true
       },
       "status": "success"
@@ -747,9 +747,9 @@
       "url": "https://kumamotoshimasaki.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:09:25.436953",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:31.391877",
         "success": true
       },
       "status": "success"
@@ -761,9 +761,9 @@
       "url": "https://miyazaki.kappaseitai.jp",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 2,
-        "timestamp": "2026-12-10T14:09:29.152561",
+        "deadline": "2026-12-18",
+        "remaining": 5,
+        "timestamp": "2026-12-11T05:34:35.009124",
         "success": true
       },
       "status": "success"
@@ -775,9 +775,9 @@
       "url": "https://kagoshima.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:09:32.796148",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:38.189031",
         "success": true
       },
       "status": "success"
@@ -789,9 +789,9 @@
       "url": "https://naha.kappaseitai.com",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:09:36.672056",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:41.898331",
         "success": true
       },
       "status": "success"
@@ -803,9 +803,9 @@
       "url": "https://nagasaki.kappaseitai.com/",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 1,
-        "timestamp": "2026-12-10T14:09:40.373849",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:45.475282",
         "success": true
       },
       "status": "success"
@@ -819,7 +819,7 @@
       "data": {
         "deadline": "2026-12-18",
         "remaining": 1,
-        "timestamp": "2026-12-10T14:09:44.085461",
+        "timestamp": "2026-12-11T05:34:48.640079",
         "success": true
       },
       "status": "success"
@@ -833,7 +833,7 @@
       "data": {
         "deadline": "2026-12-15",
         "remaining": 3,
-        "timestamp": "2026-12-10T14:09:47.338155",
+        "timestamp": "2026-12-11T05:34:51.889164",
         "success": true
       },
       "status": "success"
@@ -845,9 +845,9 @@
       "url": "https://nagamachi.kappaseitai.com/",
       "active": true,
       "data": {
-        "deadline": "2026-12-11",
-        "remaining": 2,
-        "timestamp": "2026-12-10T14:09:51.051272",
+        "deadline": "2026-12-18",
+        "remaining": 3,
+        "timestamp": "2026-12-11T05:34:55.064765",
         "success": true
       },
       "status": "success"
